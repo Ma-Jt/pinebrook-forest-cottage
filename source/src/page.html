@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b2d24">
+<title>松溪山居 · Pinebrook</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect rx='11' width='40' height='40' fill='%23233e34'/%3E%3Cpath fill='none' stroke='%23fdd997' stroke-width='2' d='M6 21 20 7l14 14M10 17v15h20V17M16 32V22h8v10'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="scene" tabindex="0" aria-label="松溪山居三维场景，拖动旋转，滚轮缩放，右键拖动平移。数字键 1 至 5 切换视角。"></canvas>
+<div id="shade" aria-hidden="true"></div>
+<main id="ui">
+  <header class="signature">
+    <svg class="mark" viewBox="0 0 80 68" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M2 55q17-7 35-2t39-2M16 58q11-2 22 1t24-1M29 63q9 3 19 1"/>
+      <path d="M24 39 39 23l16 16M28 36v15m22-15v17M39 23h14l13 15H55m7 0v15M35 52V40h8v13M54 44h4v5h-4z"/>
+      <path d="M49 23v-7h5v8m-2-12c-1-5 6-3 4-9"/>
+      <path d="M13 52V39m-3-11L16 9l6 19-3-1 5 12-4-1 4 9-9-2-10 3 5-12-4 2 7-12Z"/>
+      <path d="M67 32l4-14 4 13-2-1 4 10-3-1 4 8-8-2-4 2 2-7m3-6v18M27 30l4-12 2 6"/>
+      <circle cx="39" cy="10" r="3.7"/><path d="M39 2V0m8 10h-2m-12 0h-2m13 5 1 1M34 5l-1-1M44 5l1-1M34 15l-1 1M39 16v2"/>
+    </svg>
+    <div><h1>松溪山居</h1><div class="roman"><i></i>PINEBROOK<i></i></div></div>
+  </header>
+  <div class="tools">
+    <div id="skybox">
+      <button id="time" class="glass" aria-haspopup="true" aria-expanded="false" aria-controls="times"></button>
+      <div id="times" class="glass" hidden role="group" aria-label="选择时段"></div>
+    </div>
+    <button class="round glass" id="sound" aria-pressed="false" aria-label="环境音效" data-tip="开启环境音 · M"></button>
+    <button class="round glass" id="fullscreen" aria-label="全屏" data-tip="全屏 · F"></button>
+  </div>
+  <section id="lights" class="glass" aria-label="灯光控制">
+    <button role="switch" id="house" aria-checked="true" title="房屋灯光 (L)"><span>房屋灯光</span><i></i></button>
+    <button role="switch" id="oil" aria-checked="true" title="桌上油灯 (O)"><span>桌上油灯</span><i></i></button>
+  </section>
+  <div class="dock">
+    <div id="hint" aria-hidden="true"></div>
+    <nav id="views" class="glass" aria-label="切换视角"></nav>
+  </div>
+  <div class="actions">
+    <button class="glass round" id="orbit" aria-pressed="false" aria-label="自动环绕" data-tip="自动环绕 · R"></button>
+    <button class="glass round" id="reset" aria-label="重置视角" data-tip="重置视角 · 0"></button>
+    <button class="glass round" id="hide" aria-label="隐藏界面" data-tip="隐藏界面 · H"></button>
+  </div>
+</main>
+<button id="show" class="round glass" aria-label="显示界面" data-tip="显示界面 · H" hidden></button>
+<div id="notice" role="status" aria-live="polite"></div>
+<div id="intro"><div class="load"><span>松溪山居</span><div></div></div><p id="problem" role="alert" hidden></p></div>
+<script>/*APP*/</script>
+</body>
+</html>

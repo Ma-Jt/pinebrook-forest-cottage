@@ -1,0 +1,40 @@
+start time 544.6999999284744
+{
+  auto: false,
+  px: [ 1440, 900 ],
+  quality: 1,
+  frames: 199,
+  fps: 60,
+  p50: 16.699999999999818,
+  p90: 16.700000000000273,
+  calls: [ 54, 70 ],
+  triangles: [ 820583, 1427406 ],
+  mem: { geometries: 25, textures: 10 },
+  err: 0
+}
+{
+  auto: true,
+  px: [ 1440, 900 ],
+  quality: 1,
+  frames: 199,
+  fps: 60,
+  p50: 16.699999999999818,
+  p90: 16.700000000000728,
+  calls: [ 69, 70 ],
+  triangles: [ 1427404, 1427406 ],
+  mem: { geometries: 25, textures: 10 },
+  err: 0
+}
+{
+  auto: false,
+  px: [ 1440, 900 ],
+  quality: 1,
+  frames: 199,
+  fps: 60,
+  p50: 16.69999999999891,
+  p90: 16.700000000000728,
+  calls: [ 54, 70 ],
+  triangles: [ 820583, 1427406 ],
+  mem: { geometries: 25, textures: 10 },
+  err: 0
+}
